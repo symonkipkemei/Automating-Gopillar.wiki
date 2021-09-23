@@ -1,3 +1,21 @@
+
+
+## Parameters
+
+Within Gopillar, there exists a repository of several projects with different interventions by different designers
+The secret is to leverage on time and resources to complete one project.This will allow for time for exploration of 
+several projects and thus increasing the probabilities of winning a several project.
+
+The strategy aims at specialising on apartment small size because they bear a lot in similar. These are:
+1. Layout options
+2. Furniture options 
+3. Finishes and furniture lists
+
+Overtime, the strategy aims to expand to cover other scope sizes, from small, medium to large.
+
+
+
+
 ## procedure
 
 1. The model of work is to optimize BIM modelling.
